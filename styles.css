@@ -1,0 +1,92 @@
+/* Базові стилі для обнулення та шрифту */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* --- Стилі для Хедера (Навігаційної панелі) --- */
+
+.main-header {
+    background-color: #333; /* Темний фон для хедера */
+    padding: 15px 20px;
+    
+    /* Використання Flexbox для розташування елементів */
+    display: flex;
+    justify-content: space-between; /* Розносить ліву та праву частину по краях */
+    align-items: center; /* Вирівнює елементи по вертикалі */
+    
+    /* Фіксуємо хедер зверху екрана (за бажанням) */
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    z-index: 1000; /* Гарантує, що хедер буде над іншим вмістом */
+}
+
+/* Контейнер для логотипу та основної навігації (ліва частина) */
+.header-left {
+    display: flex;
+    align-items: center;
+}
+
+/* Стилі для логотипу */
+.logo {
+    color: #fff; /* Білий колір тексту */
+    font-size: 1.8em;
+    margin-right: 30px; /* Відступ між логотипом та кнопками */
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+/* Стилі для основного навігаційного меню */
+.main-nav {
+    display: flex; /* Розташовує кнопки в ряд */
+    gap: 20px; /* Відстань між кнопками */
+}
+
+/* Стилі для всіх навігаційних кнопок (посилань) */
+.nav-button {
+    color: #ccc; /* Світло-сірий колір тексту */
+    text-decoration: none; /* Прибирає підкреслення */
+    font-size: 1.1em;
+    padding: 5px 10px;
+    transition: color 0.3s ease; /* Плавний перехід кольору */
+}
+
+.nav-button:hover {
+    color: #fff; /* Зміна кольору при наведенні */
+}
+
+/* Стилі для кнопки "Вхід" (права частина) */
+.login-button {
+    background-color: #ff6347; /* Яскравий колір для кнопки */
+    color: #fff;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 5px; /* Заокруглені кути */
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.login-button:hover {
+    background-color: #e55337; /* Темніший колір при наведенні */
+}
+
+/* --- Стилі для Основного Вмісту --- */
+.content {
+    /* Додаємо відступ зверху, щоб вміст не ховався під фіксованим хедером */
+    padding-top: 80px; 
+    padding-left: 20px;
+    padding-right: 20px;
+    text-align: center;
+}
+
+.hero-section {
+    padding: 50px 20px;
+    background-color: #fff;
+    border-radius: 8px;
+}
